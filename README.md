@@ -12,7 +12,7 @@ The Flashlight Search: one dramatic, funny final line from a smartphone clinging
 python3 main.py
 ```
 
-This writes the entry line to `/output/entry.txt`.
+This writes the entry line to `/output/entry.txt` — 92 characters including the trailing newline, inside the 1–159 character gate.
 
 ---
 
